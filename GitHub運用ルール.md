@@ -23,4 +23,4 @@
 7. 依頼されたメンバーは最終レビューを行ない、問題無ければmasterにmerge！
 
 参考：
-[ハップハザードGitLab運用ルール](https://gitlab.com/masters2018/haphazard/wikis/GitLab%E9%81%8B%E7%94%A8%E3%83%AB%E3%83%BC%E3%83%AB)
+[Git（GitHub）の運用で気をつけていること](https://blog.a-know.me/entry/2015/09/13/172437)
